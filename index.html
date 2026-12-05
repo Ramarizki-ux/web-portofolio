@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>[NAMA LU] | Mahasiswa S1 Teknologi Informasi</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-content">
+        <a href="#home" class="logo">PORTO<span>FOLIO</span></a>
+        <nav id="navMenu">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#research">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="nav-right">
+          <a href="#contact" class="nav-button"
+            >Let's Talk <i class="fas fa-arrow-right"></i
+          ></a>
+          <button class="dark-btn" id="darkToggle">🌙 Dark</button>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <span class="welcome">WELCOME TO MY PORTFOLIO</span>
+          <h1>Hello, I'm<br /><span>RAMA RIZKI</span></h1>
+          <h2>Mahasiswa S1 Teknologi Informasi | Web Developer Pemula</h2>
+          <p>
+            Mahasiswa Teknologi Informasi yang fokus di bidang Pemrograman Web,
+            Database, dan pengembangan aplikasi. Saat ini aktif belajar HTML, CSS,
+            JavaScript, Python, dan SQL lewat praktikum Pemrograman Web.
+          </p>
+          <div class="hero-buttons">
+            <a href="#about" class="btn-primary"
+              >Explore My Profile <i class="fas fa-arrow-right"></i
+            ></a>
+            <a href="#contact" class="btn-outline">Contact Me</a>
+          </div>
+          <div class="social-links">
+            <a href="https://github.com/[USERNAME GITHUB LU]" target="_blank" aria-label="GitHub"
+              ><i class="fab fa-github"></i
+            ></a>
+            <a href="https://linkedin.com/in/[USERNAME LINKEDIN LU]" target="_blank" aria-label="LinkedIn"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a href="https://www.instagram.com/[USERNAME IG LU]/" target="_blank" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a href="mailto:[EMAIL LU]" aria-label="Email"
+              ><i class="fas fa-envelope"></i
+            ></a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <div class="image-bg"></div>
+          <img
+            src="assets/Images/foto-lu.jpeg"
+            alt="Foto [NAMA LU]"
+            onerror="
+              this.style.display = 'none';
+              this.nextElementSibling.style.display = 'grid';
+            "
+          />
+          <div class="photo-placeholder">
+            <i class="fas fa-user"></i><span>Ganti dengan foto profil</span>
+          </div>
+          <div class="floating-card">
+            <i class="fas fa-graduation-cap"></i>
+            <div><strong>Mahasiswa TF</strong><small>Semester 3</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-heading">
+          <span>ABOUT ME</span>
+          <h2>Discover My <strong>Profile</strong></h2>
+          <p>
+            Mengenal lebih dekat profil, perjalanan, dan bidang keahlian saya.
+          </p>
+        </div>
+        <div class="about-grid">
+          <div class="about-info">
+            <h3>Mahasiswa Teknologi Informasi yang suka ngoding web.</h3>
+            <p>
+              Saya [NAMA LU], mahasiswa S1 Teknologi Informasi. Saya suka
+              membuat website yang sederhana, responsif, dan bermanfaat. Lewat
+              tugas praktikum ini, saya belajar membuat portofolio dari nol
+              sampai bisa dibuka di HP dan laptop.
+            </p>
+            <p>
+              Fokus saya saat ini: Pemrograman Web, Basis Data, dan Logika
+              Pemrograman.
+            </p>
+            <a
+              href="assets/Images/cv-lu.jpg"
+              download="cv-lu.png"
+              class="btn-primary"
+              >Download CV <i class="fas fa-download"></i
+            ></a>
+          </div>
+          <div class="about-details">
+            <div class="detail-item">
+              <i class="fas fa-user"></i>
+              <div>
+                <small>Nama Lengkap</small><strong>RAMA RIZKI</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-briefcase"></i>
+              <div><small>Profesi</small><strong>Mahasiswa S1 TF</strong></div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-graduation-cap"></i>
+              <div>
+                <small>Pendidikan</small
+                ><strong>Teknologi Informasi (S1)</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div><small>Lokasi</small><strong>LOMBOK TENGAH, Indonesia</strong></div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <small>Email</small><strong>ramarizki496@gmail.com</strong>
+              </div>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-globe"></i>
+              <div>
+                <small>Website</small><strong>ramarizki.github.io</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- UDAH DIUBAH: SKILLS PUNYA LU -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY EXPERTISE</span>
+          <h2>Professional <strong>Skills</strong></h2>
+          <p>Kompetensi yang saya kembangkan selama kuliah.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <i class="fas fa-code"></i>
+            <h3>HTML & CSS</h3>
+            <p>
+              Membuat struktur website dan styling yang rapi dan responsif.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-bolt"></i>
+            <h3>JavaScript Dasar</h3>
+            <p>
+              Membuat interaksi sederhana seperti dark mode, filter, dan menu responsif.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-database"></i>
+            <h3>Database & SQL</h3>
+            <p>
+              Membuat database, tabel, dan query dasar untuk kebutuhan aplikasi web.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fab fa-python"></i>
+            <h3>Python Dasar</h3>
+            <p>
+              Belajar logika pemrograman dan membuat program sederhana.
+            </p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-network-wired"></i>
+            <h3>Sistem Operasi & Jaringan Dasar</h3>
+            <p>Memahami dasar instalasi, konfigurasi, dan troubleshooting.</p>
+          </article>
+          <article class="skill-card">
+            <i class="fas fa-users"></i>
+            <h3>Kerja Tim & Komunikasi</h3>
+            <p>
+              Terbiasa kerja kelompok, presentasi, dan menyelesaikan tugas tepat waktu.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- UDAH DIUBAH: EDUCATION + ORGANISASI PUNYA LU -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY JOURNEY</span>
+          <h2>Education & <strong>Experience</strong></h2>
+          <p>Perjalanan pendidikan dan pengalaman saya.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-date">2025 - Sekarang</span>
+            <h3>Mahasiswa S1 Teknologi Informasi</h3>
+            <h4>[Universitas teknologi informasi] - Semester 3</h4>
+            <p>
+              Mempelajari Pemrograman Web, Basis Data, Algoritma, dan Sistem
+              Operasi. Aktif mengerjakan praktikum dan proyek kelompok.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">2025 - Sekarang</span>
+            <h3>Anggota Organisasi [cyber security]</h3>
+            <h4>[Anggota Divisi Humas]</h4>
+            <p>
+              Aktif mengikuti kegiatan organisasi, membantu dokumentasi dan
+              koordinasi acara, serta belajar kerja tim dan manajemen waktu.
+            </p>
+          </article>
+          <article class="timeline-item">
+            <span class="timeline-date">2026</span>
+            <h3>Peserta Praktikum Pemrograman Web</h3>
+            <h4>Mata Kuliah Praktikum</h4>
+            <p>
+              Membuat website portofolio, form, dan proyek web responsif
+              menggunakan HTML, CSS, dan JavaScript.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- UDAH DIUBAH: RESEARCH & PROJECTS PUNYA LU -->
+    <section class="section research" id="research">
+      <div class="container">
+        <div class="section-heading">
+          <span>MY WORK</span>
+          <h2>Research & <strong>Projects</strong></h2>
+          <p>3 proyek saya - coba klik filter-nya!</p>
+        </div>
+        <div class="filter-wrap">
+          <button class="filter-btn active" data-filter="all">Semua</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="data">Database</button>
+        </div>
+        <div class="research-grid" id="projectGrid">
+          <article class="research-card" data-cat="web">
+            <div class="research-icon"><i class="fas fa-globe"></i></div>
+            <span>WEB DEVELOPMENT</span>
+            <h3>Website Portofolio Pribadi</h3>
+            <p>
+              Website portofolio responsif untuk tugas Praktikum Pemrograman Web,
+              dibuat dengan HTML, CSS, dan JavaScript.
+            </p>
+            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+          </article>
+          <article class="research-card" data-cat="data">
+            <div class="research-icon"><i class="fas fa-database"></i></div>
+            <span>DATABASE</span>
+            <h3>[membuat web portofolio]</h3>
+            <p>
+              [Deskripsi singkat proyek database lu - contoh: Sistem pendataan
+              sederhana menggunakan MySQL dan query dasar.]
+            </p>
+            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+          </article>
+          <article class="research-card" data-cat="web">
+            <div class="research-icon"><i class="fas fa-list-check"></i></div>
+            <span>WEB / UI</span>
+            <h3>[menghubungkan web menggunakan github]</h3>
+            <p>
+              [Website sederhana
+              untuk tugas kuliah / kebutuhan organisasi.]
+            </p>
+            <a href="#">View Project <i class="fas fa-arrow-right"></i></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <span>GET IN TOUCH</span>
+          <h2>Let's Work Together</h2>
+          <p>
+            Terbuka untuk kolaborasi tugas, proyek kampus, dan belajar bareng.
+          </p>
+          <p>
+            <b>Email:</b> [ramarizki496@gmail.com] | <b>Lokasi:</b> [LOMBOK TENGAH],
+            Indonesia
+          </p>
+          <a href="mailto:[EMAIL LU]" class="btn-primary"
+            >Kirim Email <i class="fas fa-paper-plane"></i
+          ></a>
+          <div class="contact-social">
+            <a href="https://github.com/[USERNAME GITHUB LU]" target="_blank"
+              ><i class="fab fa-github"></i> GitHub</a
+            >
+            <a href="https://linkedin.com/in/[USERNAME LINKEDIN LU]" target="_blank"
+              ><i class="fab fa-linkedin-in"></i> LinkedIn</a
+            >
+            <a href="https://www.instagram.com/[USERNAME IG LU]/" target="_blank"
+              ><i class="fab fa-instagram"></i> Instagram</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container footer-content">
+        <a href="#home" class="logo">PORTOFOLIO</a>
+        <p>© 2026 [NAMA LU]. All Rights Reserved.</p>
+        <div class="footer-social">
+          <a href="https://linkedin.com/in/[USERNAME LINKEDIN LU]"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://github.com/[USERNAME GITHUB LU]"><i class="fab fa-github"></i></a>
+          <a href="https://www.instagram.com/[USERNAME IG LU]/"
+            ><i class="fab fa-instagram"></i
+          ></a>
+        </div>
+      </div>
+    </footer>
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
